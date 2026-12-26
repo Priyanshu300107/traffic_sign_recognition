@@ -5,6 +5,10 @@ A deep learning-based traffic sign classification system built using Convolution
 
 The application classifies traffic signs into 43 categories from the German Traffic Sign Recognition Benchmark (GTSRB) dataset and includes an experimental mechanism for identifying potentially unfamiliar signs.
 
+## Application Preview
+
+![Traffic Sign Recognition App](outputs/screenshots/app_screenshot.png)
+
 ## Features
 
 - Traffic sign classification across 43 categories.
