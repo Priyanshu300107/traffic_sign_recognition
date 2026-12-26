@@ -7,7 +7,7 @@ The application classifies traffic signs into 43 categories from the German Traf
 
 ## Application Preview
 
-![Traffic Sign Recognition App](outputs/screenshots/app_screenshot.png)
+![Traffic Sign Recognition App](outputs/screenshots/app.png)
 
 ## Features
 
